@@ -1,11 +1,15 @@
+"
+I test FamixTagModel, the model holding the tags of a Moose model.
+"
 Class {
 	#name : 'FamixTagModelTest',
 	#superclass : 'TestCase',
 	#instVars : [
 		'model'
 	],
-	#category : 'Famix-Tagging-Tests',
-	#package : 'Famix-Tagging-Tests'
+	#category : 'Famix-Tagging-Tests-Core',
+	#package : 'Famix-Tagging-Tests',
+	#tag : 'Core'
 }
 
 { #category : 'running' }

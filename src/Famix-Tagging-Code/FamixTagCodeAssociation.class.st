@@ -21,8 +21,9 @@ Class {
 		'stop',
 		'sourceAnchor'
 	],
-	#category : 'Famix-Tagging-Code',
-	#package : 'Famix-Tagging-Code'
+	#category : 'Famix-Tagging-Code-Core',
+	#package : 'Famix-Tagging-Code',
+	#tag : 'Core'
 }
 
 { #category : 'meta' }

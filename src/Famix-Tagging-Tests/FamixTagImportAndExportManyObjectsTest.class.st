@@ -1,8 +1,12 @@
+"
+I test the import and the export of tags when many objects are tagged.
+"
 Class {
 	#name : 'FamixTagImportAndExportManyObjectsTest',
 	#superclass : 'FamixTagMooseModelTest',
-	#category : 'Famix-Tagging-Tests',
-	#package : 'Famix-Tagging-Tests'
+	#category : 'Famix-Tagging-Tests-Core',
+	#package : 'Famix-Tagging-Tests',
+	#tag : 'Core'
 }
 
 { #category : 'running' }

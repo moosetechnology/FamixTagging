@@ -1,11 +1,15 @@
+"
+I test the tag methods that MooseGroup offers, such as tagging the entities of a group.
+"
 Class {
 	#name : 'FamixTagMooseGroupTest',
 	#superclass : 'TestCase',
 	#instVars : [
 		'model'
 	],
-	#category : 'Famix-Tagging-Tests',
-	#package : 'Famix-Tagging-Tests'
+	#category : 'Famix-Tagging-Tests-Core',
+	#package : 'Famix-Tagging-Tests',
+	#tag : 'Core'
 }
 
 { #category : 'running' }

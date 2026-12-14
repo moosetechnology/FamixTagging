@@ -1,8 +1,12 @@
+"
+I test the tag methods that MooseEntity offers, such as tagging an entity and checking its tags.
+"
 Class {
 	#name : 'FamixTagMooseEntityTest',
 	#superclass : 'FamixTagMooseModelTest',
-	#category : 'Famix-Tagging-Tests',
-	#package : 'Famix-Tagging-Tests'
+	#category : 'Famix-Tagging-Tests-Core',
+	#package : 'Famix-Tagging-Tests',
+	#tag : 'Core'
 }
 
 { #category : 'tests' }

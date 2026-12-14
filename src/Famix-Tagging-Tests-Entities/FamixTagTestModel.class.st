@@ -1,3 +1,6 @@
+"
+I am a Famix model containing test entities, used by the FamixTagging tests.
+"
 Class {
 	#name : 'FamixTagTestModel',
 	#superclass : 'MooseModel',

@@ -1,3 +1,6 @@
+"
+I test the import of tags from another model, including the copy of parent tags.
+"
 Class {
 	#name : 'FamixTagImportFromModelTest',
 	#superclass : 'TestCase',
@@ -5,8 +8,9 @@ Class {
 		'model1',
 		'model2'
 	],
-	#category : 'Famix-Tagging-Tests',
-	#package : 'Famix-Tagging-Tests'
+	#category : 'Famix-Tagging-Tests-Core',
+	#package : 'Famix-Tagging-Tests',
+	#tag : 'Core'
 }
 
 { #category : 'running' }

@@ -1,8 +1,12 @@
+"
+I test the categories of tags, such as adding a category to a tag and removing it.
+"
 Class {
 	#name : 'FamixTagAndCategoriesTest',
 	#superclass : 'TestCase',
-	#category : 'Famix-Tagging-Tests',
-	#package : 'Famix-Tagging-Tests'
+	#category : 'Famix-Tagging-Tests-Core',
+	#package : 'Famix-Tagging-Tests',
+	#tag : 'Core'
 }
 
 { #category : 'tests' }
