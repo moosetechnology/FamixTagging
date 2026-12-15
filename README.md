@@ -27,7 +27,7 @@ To add it to your baseline:
     	with: [ spec repository: 'github://moosetechnology/FamixTagging:v1.x.x/src' ]
 ```
 
-Note that you can replace the #v1.x.x by another branch such as #development or a tag such as #v1.0.0, #v1.? or #v1.1.?.
+Note that you can replace the #v1.x.x by the #master branch, which holds the latest code, or by a tag such as #v1.0.0, #v1.? or #v1.1.?.
 
 
 ## Documentation
@@ -50,7 +50,7 @@ Thus, it should be safe to depend on a fixed major version and moving minor vers
 
 | Version 	| Compatible Pharo versions 		|
 |-------------	|---------------------------	|
-| 1.x.x       	| Pharo 80				|
+| 1.x.x       	| Pharo 14, 15			|
 
 ## Contact
 
