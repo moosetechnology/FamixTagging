@@ -1,11 +1,15 @@
+"
+I test the tag methods that MooseModel offers, such as importing tags into a model.
+"
 Class {
 	#name : 'FamixTagMooseModelTest',
 	#superclass : 'TestCase',
 	#instVars : [
 		'model'
 	],
-	#category : 'Famix-Tagging-Tests',
-	#package : 'Famix-Tagging-Tests'
+	#category : 'Famix-Tagging-Tests-Core',
+	#package : 'Famix-Tagging-Tests',
+	#tag : 'Core'
 }
 
 { #category : 'accessing' }

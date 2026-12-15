@@ -1,11 +1,15 @@
+"
+I test the basic operations of a model with tags, such as tagging entities and creating tags.
+"
 Class {
 	#name : 'FamixTagBasicModelTest',
 	#superclass : 'TestCase',
 	#instVars : [
 		'model'
 	],
-	#category : 'Famix-Tagging-Tests',
-	#package : 'Famix-Tagging-Tests'
+	#category : 'Famix-Tagging-Tests-Core',
+	#package : 'Famix-Tagging-Tests',
+	#tag : 'Core'
 }
 
 { #category : 'running' }

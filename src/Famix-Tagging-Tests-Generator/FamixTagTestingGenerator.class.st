@@ -1,3 +1,6 @@
+"
+I generate the test entities of FamixTagging from the Famix test models.
+"
 Class {
 	#name : 'FamixTagTestingGenerator',
 	#superclass : 'FamixMetamodelGenerator',
@@ -8,11 +11,11 @@ Class {
 		'invocation',
 		'class',
 		'package',
-		'entity',
 		'sourceTextAnchor'
 	],
-	#category : 'Famix-Tagging-Tests-Generator',
-	#package : 'Famix-Tagging-Tests-Generator'
+	#category : 'Famix-Tagging-Tests-Generator-Core',
+	#package : 'Famix-Tagging-Tests-Generator',
+	#tag : 'Core'
 }
 
 { #category : 'accessing' }

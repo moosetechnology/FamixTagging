@@ -1,3 +1,6 @@
+"
+I test the export of tags to STON.
+"
 Class {
 	#name : 'FamixTagExportTest',
 	#superclass : 'TestCase',
@@ -7,8 +10,9 @@ Class {
 		'tagModel',
 		'export'
 	],
-	#category : 'Famix-Tagging-Tests',
-	#package : 'Famix-Tagging-Tests'
+	#category : 'Famix-Tagging-Tests-Core',
+	#package : 'Famix-Tagging-Tests',
+	#tag : 'Core'
 }
 
 { #category : 'running' }

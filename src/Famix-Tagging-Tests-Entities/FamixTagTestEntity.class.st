@@ -1,3 +1,6 @@
+"
+I am an entity of the test model used by the FamixTagging tests. I can be tagged like any Famix entity.
+"
 Class {
 	#name : 'FamixTagTestEntity',
 	#superclass : 'MooseEntity',

@@ -1,11 +1,15 @@
+"
+I test the dependencies between tags, such as the provider and client tags of a composite tag.
+"
 Class {
 	#name : 'FamixTagDependenciesTest',
 	#superclass : 'TestCase',
 	#instVars : [
 		'model'
 	],
-	#category : 'Famix-Tagging-Tests',
-	#package : 'Famix-Tagging-Tests'
+	#category : 'Famix-Tagging-Tests-Core',
+	#package : 'Famix-Tagging-Tests',
+	#tag : 'Core'
 }
 
 { #category : 'running' }
@@ -73,7 +77,7 @@ FamixTagDependenciesTest >> tagNamed: aString [
 	^ model tags detect: [ :tag | tag name = aString ]
 ]
 
-{ #category : 'running' }
+{ #category : 'tests' }
 FamixTagDependenciesTest >> testClientsTagFromCompositeTag [
 	self assert: ((self tagNamed: 'classTag2') allClientsIn: {(self tagNamed: 'compositeTag1')} forModel: model) size equals: 1
 ]
@@ -91,7 +95,7 @@ FamixTagDependenciesTest >> testNumberOfLinesOfCode [
 	self assert: ((model tagNamed: 'compositeTag1>classTag1') allEntitiesRecursivelyIn: model collect: #numberOfLinesOfCode) sumNumbers equals: 10
 ]
 
-{ #category : 'running' }
+{ #category : 'tests' }
 FamixTagDependenciesTest >> testProviderTagToCompositeTag [
 	self assert: ((self tagNamed: 'classTag1') allProvidersIn: {(self tagNamed: 'compositeTag2')} forModel: model) size equals: 1
 ]
