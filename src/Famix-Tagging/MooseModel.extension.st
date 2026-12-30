@@ -63,7 +63,7 @@ MooseModel >> importTagsFrom: otherModel [
 MooseModel >> removeTagProperties [
 	"I am used when we remove tags to update the caches"
 
-	cache keysAndValuesRemove: [ :key :value | key asString includesSubstring: 'FamixTag' ]
+	self entityCache keysAndValuesRemove: [ :key :value | key asString includesSubstring: 'FamixTag' ]
 ]
 
 { #category : '*Famix-Tagging' }
